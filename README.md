@@ -11,7 +11,7 @@ The idea behind CineMatch is straightforward:
 This project focuses on explaining **how recommendations work**, not just showing results,
 which makes it ideal for learning, demos, and academic projects.
 
-🔗 Live Demo (Frontend): https://cine-match-c75029ed.base44.app/home
+🔗 Live Demo (Frontend): [https://cine-match-c75029ed.base44.app/home](https://cine-match-c75029ed.base44.app/recommendations)
 
 ---
 
